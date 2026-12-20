@@ -15,3 +15,16 @@
 .studio-gallery b{font-size:13px;color:#fff}
 .studio-gallery small{font-size:10px;color:#c2cce4}
 @media(max-width:720px){.portrait{height:75px}.studio-gallery{grid-template-columns:1fr;gap:10px}.studio-gallery article,.studio-gallery img{height:170px;min-height:170px}.hero-photo{inset:4% 1%;border-radius:22px}}
+
+/* Country voice identity icons */
+.country-voices{padding:58px 6%;background:linear-gradient(180deg,#090e20,#070b17)}
+.country-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px;margin-top:26px}
+.country-card{font:inherit;color:#f5f6ff;background:linear-gradient(145deg,#141d36,#0b1122);border:1px solid #303e65;border-radius:17px;padding:17px 10px;display:flex;align-items:center;gap:8px;flex-direction:column;cursor:pointer;transition:.25s}
+.country-card:hover,.country-card:focus-visible{transform:translateY(-4px);border-color:#9a69ff;box-shadow:0 12px 30px #743bff30;outline:none}
+.country-avatar{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;position:relative;background:radial-gradient(circle at 35% 25%,#354879,#141b36 70%);border:1px solid #6474ad;box-shadow:0 0 22px #713bff30}
+.country-flag{position:absolute;top:-5px;right:-7px;width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#202a46;border:2px solid #9b80ff;font-size:17px;line-height:1}
+.person-symbol{font-size:39px;line-height:1;color:#d8caff;text-shadow:0 0 15px #a46cff}
+.country-card b{font-size:13px}
+.country-card small{font-size:10px;color:#9eacd0}
+@media(max-width:900px){.country-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:520px){.country-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}.country-card{padding:13px 6px}.country-avatar{width:58px;height:58px}}

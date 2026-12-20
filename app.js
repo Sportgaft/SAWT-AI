@@ -9,3 +9,11 @@ document.querySelectorAll('[data-plan]').forEach(b=>b.addEventListener('click',(
 $('langBtn').addEventListener('click',()=>toast('سيتم إضافة الواجهة الإنجليزية في مرحلة الترجمة.'));
 $('menuBtn').addEventListener('click',()=>document.querySelector('nav').classList.toggle('open'));
 if('speechSynthesis'in window)speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices();
+// Country cards select the matching country in the voice form.
+document.querySelectorAll(".country-card").forEach(card=>{
+ card.addEventListener("click",()=>{
+  const country=document.getElementById("country");
+  if(country){country.value=card.dataset.country;country.dispatchEvent(new Event("change",{bubbles:true}));}
+  document.getElementById("text")?.scrollIntoView({behavior:"smooth",block:"center"});
+ });
+});
